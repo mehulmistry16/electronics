@@ -1,0 +1,231 @@
+[
+  {
+    "name": "MacBook Pro 14 M3 Pro",
+    "brand": "Apple",
+    "category": "laptop",
+    "price": 199900,
+    "originalPrice": 219900,
+    "description": "14-inch MacBook Pro with M3 Pro chip delivers groundbreaking performance for professionals. Features stunning Liquid Retina XDR display, up to 18 hours battery life, and incredible capabilities for video editing, 3D rendering, and software development.",
+    "images": [
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800"
+    ],
+    "inStock": true,
+    "rating": 4.8,
+    "reviewCount": 234,
+    "specs": {
+      "processor": "Apple M3 Pro 11-core",
+      "ram": "16GB Unified Memory",
+      "storage": "512GB SSD",
+      "display": "14.2-inch Liquid Retina XDR",
+      "battery": "Up to 18 hours",
+      "graphics": "14-core GPU",
+      "os": "macOS Sonoma",
+      "weight": "1.55 kg"
+    }
+  },
+  {
+    "name": "Dell XPS 15 9530",
+    "brand": "Dell",
+    "category": "laptop",
+    "price": 134990,
+    "originalPrice": 149990,
+    "description": "Dell XPS 15 combines powerful performance with stunning design. Intel Core i7, NVIDIA GeForce RTX 4050 graphics, and beautiful 15.6-inch OLED display make it perfect for creators and professionals.",
+    "images": [
+      "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=800"
+    ],
+    "inStock": true,
+    "rating": 4.6,
+    "reviewCount": 189,
+    "specs": {
+      "processor": "Intel Core i7-13700H",
+      "ram": "16GB DDR5",
+      "storage": "512GB NVMe SSD",
+      "display": "15.6-inch 3.5K OLED",
+      "battery": "86 WHr, up to 13 hours",
+      "graphics": "NVIDIA GeForce RTX 4050 6GB",
+      "os": "Windows 11 Pro",
+      "weight": "1.86 kg"
+    }
+  },
+  {
+    "name": "HP Pavilion Gaming 15",
+    "brand": "HP",
+    "category": "laptop",
+    "price": 74990,
+    "originalPrice": 84990,
+    "description": "Affordable gaming laptop with solid performance. Features AMD Ryzen 5, NVIDIA GTX 1650 graphics, and 144Hz display for smooth gaming experience under budget.",
+    "images": [
+      "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=800"
+    ],
+    "inStock": true,
+    "rating": 4.3,
+    "reviewCount": 445,
+    "specs": {
+      "processor": "AMD Ryzen 5 5600H",
+      "ram": "8GB DDR4",
+      "storage": "512GB SSD",
+      "display": "15.6-inch FHD 144Hz",
+      "battery": "52.5 WHr",
+      "graphics": "NVIDIA GeForce GTX 1650 4GB",
+      "os": "Windows 11 Home",
+      "weight": "2.23 kg"
+    }
+  },
+  {
+    "name": "iPhone 15 Pro Max",
+    "brand": "Apple",
+    "category": "phone",
+    "price": 159900,
+    "originalPrice": 169900,
+    "description": "iPhone 15 Pro Max features titanium design, A17 Pro chip, and advanced camera system with 5x telephoto. ProMotion display, Action button, and all-day battery life.",
+    "images": [
+      "https://images.unsplash.com/photo-1696446702811-1293b7e56d7e?w=800"
+    ],
+    "inStock": true,
+    "rating": 4.9,
+    "reviewCount": 1234,
+    "specs": {
+      "processor": "A17 Pro 6-core",
+      "ram": "8GB",
+      "storage": "256GB",
+      "display": "6.7-inch Super Retina XDR",
+      "camera": "48MP Main + 12MP Ultra Wide + 12MP Telephoto (5x)",
+      "battery": "Up to 29 hours video playback",
+      "screenSize": "6.7 inches"
+    }
+  },
+  {
+    "name": "Samsung Galaxy S24 Ultra",
+    "brand": "Samsung",
+    "category": "phone",
+    "price": 129999,
+    "originalPrice": 134999,
+    "description": "Samsung's flagship with 200MP camera, built-in S Pen, and powerful Snapdragon 8 Gen 3 processor. Features stunning 6.8-inch Dynamic AMOLED display and industry-leading AI features.",
+    "images": [
+      "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=800"
+    ],
+    "inStock": true,
+    "rating": 4.8,
+    "reviewCount": 892,
+    "specs": {
+      "processor": "Snapdragon 8 Gen 3",
+      "ram": "12GB",
+      "storage": "256GB",
+      "display": "6.8-inch Dynamic AMOLED 2X",
+      "camera": "200MP Main + 12MP Ultra Wide + 50MP Telephoto + 10MP Telephoto",
+      "battery": "5000mAh, 45W fast charging",
+      "screenSize": "6.8 inches"
+    }
+  },
+  {
+    "name": "Google Pixel 8 Pro",
+    "brand": "Google",
+    "category": "phone",
+    "price": 106999,
+    "originalPrice": 114999,
+    "description": "Google's AI-powered flagship with Tensor G3 chip. Exceptional camera with Magic Editor, Best Take, and Audio Magic Eraser. Pure Android experience with 7 years of updates.",
+    "images": [
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800"
+    ],
+    "inStock": true,
+    "rating": 4.7,
+    "reviewCount": 567,
+    "specs": {
+      "processor": "Google Tensor G3",
+      "ram": "12GB",
+      "storage": "128GB",
+      "display": "6.7-inch LTPO OLED 120Hz",
+      "camera": "50MP Main + 48MP Ultra Wide + 48MP Telephoto",
+      "battery": "5050mAh, 30W fast charging",
+      "screenSize": "6.7 inches"
+    }
+  },
+  {
+    "name": "OnePlus 12",
+    "brand": "OnePlus",
+    "category": "phone",
+    "price": 64999,
+    "originalPrice": 69999,
+    "description": "Flagship killer with Snapdragon 8 Gen 3, 120Hz ProXDR display, and Hasselblad camera system. Features 100W fast charging and premium design at competitive price.",
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800"
+    ],
+    "inStock": true,
+    "rating": 4.6,
+    "reviewCount": 721,
+    "specs": {
+      "processor": "Snapdragon 8 Gen 3",
+      "ram": "12GB",
+      "storage": "256GB",
+      "display": "6.82-inch AMOLED 120Hz",
+      "camera": "50MP Main + 48MP Ultra Wide + 64MP Telephoto",
+      "battery": "5400mAh, 100W SuperVOOC",
+      "screenSize": "6.82 inches"
+    }
+  },
+  {
+    "name": "iPad Pro 12.9 M2",
+    "brand": "Apple",
+    "category": "tablet",
+    "price": 112900,
+    "originalPrice": 119900,
+    "description": "Ultimate iPad experience with M2 chip and Liquid Retina XDR display. Perfect for professionals, artists, and content creators. Supports Apple Pencil and Magic Keyboard.",
+    "images": [
+      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800"
+    ],
+    "inStock": true,
+    "rating": 4.8,
+    "reviewCount": 345,
+    "specs": {
+      "processor": "Apple M2 8-core",
+      "ram": "8GB",
+      "storage": "128GB",
+      "display": "12.9-inch Liquid Retina XDR",
+      "camera": "12MP Wide + 10MP Ultra Wide",
+      "battery": "Up to 10 hours",
+      "screenSize": "12.9 inches"
+    }
+  },
+  {
+    "name": "Samsung Galaxy Tab S9",
+    "brand": "Samsung",
+    "category": "tablet",
+    "price": 79999,
+    "originalPrice": 84999,
+    "description": "Premium Android tablet with Dynamic AMOLED 2X display and included S Pen. IP68 water resistance and powerful performance for productivity and entertainment.",
+    "images": [
+      "https://images.unsplash.com/photo-1585790050230-5dd28404f1ed?w=800"
+    ],
+    "inStock": true,
+    "rating": 4.6,
+    "reviewCount": 198,
+    "specs": {
+      "processor": "Snapdragon 8 Gen 2",
+      "ram": "8GB",
+      "storage": "128GB",
+      "display": "11-inch Dynamic AMOLED 2X",
+      "camera": "13MP + 8MP Ultra Wide",
+      "battery": "8400mAh, 45W charging",
+      "screenSize": "11 inches"
+    }
+  },
+  {
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "accessory",
+    "price": 29990,
+    "originalPrice": 34990,
+    "description": "Industry-leading noise canceling headphones with exceptional sound quality. 30-hour battery life, multipoint connection, and premium comfort for all-day wear.",
+    "images": [
+      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800"
+    ],
+    "inStock": true,
+    "rating": 4.9,
+    "reviewCount": 2134,
+    "specs": {
+      "battery": "Up to 30 hours",
+      "display": "Active Noise Cancellation",
+      "processor": "HD Noise Canceling Processor QN1"
+    }
+  }
+]
